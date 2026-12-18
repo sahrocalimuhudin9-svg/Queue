@@ -99,10 +99,8 @@ public class circularQueueArray<T> {
         }
 
         for (int i = 0; i < count; i++) {
-
             int index = (front + i) % Job.length;
-
-            System.out.println(Job[index]);
+            ((Job)Job[index]).displayJob();
         }
     }
 }
