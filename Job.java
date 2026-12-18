@@ -56,11 +56,5 @@ public class Job {
         System.out.println("----------------------");
     }
 
-    @Override
-    public String toString() {
-        return "Job ID: " + jobId +
-                ", Student: " + studentName +
-                ", Document: " + documentName +
-                ", Pages: " + pages;
-    }
+
 }
